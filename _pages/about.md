@@ -17,8 +17,8 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Wenxuan Song (宋文轩), a third-year Ph.D. student in the ROAS Thrust at the Hong Kong University of Science and Technology (Guangzhou), advised by [Haoang Li](https://sites.google.com/view/haoangli/homepage). My research focuses on robotic foundation models (RFM).
-I have been conducting research in embodied intelligence and robot learning, with publications in top-tier venues including ICLR, ECCV, CVPR, and T-RO. So far, I have published **12** first-author or co-first-author papers.
+I am Wenxuan Song (宋文轩), a third-year Ph.D. student in the ROAS Thrust at the Hong Kong University of Science and Technology (Guangzhou), advised by [Haoang Li](https://sites.google.com/view/haoangli/homepage). My research focuses on robotic foundation models (RFM) and scalable physical simulation (SPS).
+I have been conducting research in embodied intelligence and robot learning, with publications in top-tier venues including ICLR, ECCV, CVPR, and T-RO. So far, I have published **14** first-author or co-first-author papers.
 
 My work *ReconVLA: Reconstructive Vision–Language–Action Model as Effective Robot Perceiver* received the **AAAI 2026 Outstanding Paper Award**. To the best of my knowledge, it is the first embodied AI work to receive a best paper award at a top-tier machine learning conference. This work also initiated the research direction of robot visual representation alignment. Follow-up work in this line, *Spatial Forcing*, was adopted in the runner-up solution of the IROS 2025 Agibot World Challenge and was later accepted to ICLR 2026. I was also honored as an ICML 2026 Gold Reviewer.
 
@@ -50,6 +50,8 @@ Email: songwenxuan0115 [AT] gmail.com
 - **Golden Reviewer**, International Conference of Machine Learning (ICML-26), 2026
 
 # Recent
+
+- **[ESEnv-2k](https://embodiedsmith.github.io/esenv-2k/).** Powered by [EmbodiedSmith](https://arxiv.org/abs/2610.07969), we open-source **2,000 room-level simulation environments** generated via Text-to-Sim for Robot-Use Agents and frontier models. Each environment supports diverse manipulation tasks and has been validated for physical stability and robot reachability. We aim to scale to **one million environments** for pretraining, agentic RL, and generalization evaluation of foundation models. Explore our [interactive demo](https://embodiedsmith.github.io/esenv-2k/) and [dataset](https://huggingface.co/datasets/ES-Lab/ESEnv-2k)!
 
 - **[SLA](https://embodiedsla.github.io/).** In collaboration with [Fuhao Li](https://haofuly.github.io/), we propose the Spatial-Language-Action model (SLA), the first robot foundation model (RFM) to use more than **10,000 hours** of data for 3D pretraining. SLA achieves state-of-the-art performance on the [RoboDojo-Real Benchmark](https://robodojo-benchmark.com/leaderboard?bench=realworld#robodojo) and in other real-world experiments. We believe SLA could serve as an alternative to leading vision-language-action models (VLAs) such as π₀.₅. We welcome everyone to try it out!
 

@@ -38,7 +38,7 @@ Email: songwenxuan0115 [AT] gmail.com
 - **(Now) Xiaomi**, I am currently an intern in Xiaomi’s Robotics Foundation Model team through its Top Talent Program, focusing on large-scale data infrastructure and model pretraining. At Xiaomi, we released [Xiaomi-Robotics-1 (XR1)](https://arxiv.org/pdf/2607.15330), which is pretrained on 100k hours of UMI data (the **second-largest** training data scale globally at the time) and achieves SOTA performance on RoboDojo, RoboCasa 365, and VLABench at the time.
 - **(Previous) OLA Dimensions**, In collaboration with Prof. Haoang Li and Dr. Shunbo Zhou, I have led the development of Ola Dimensions’ first-generation foundation model. I led a 20-member team spanning academia and industry to conduct pretraining using more than 300 H-series GPUs and 10k hours of data. At OLA, we released [UniWAM](https://uniwam.github.io/), which **proposes the scaling law of human-robot co-training for the first time** and achieves SOTA performance on RoboTwin 2.0 Clean2Rand and LIBERO-PLUS.
 
-# 🏆 Honors
+<!-- # 🏆 Honors
 - **Leading Technologies Award**, World Internet Conference (Key Technology Category), 2026
 - **Best Tool Paper**, IROS-26 ScaleInfra Workshop, 2026
 - **Scholarship**, Ant Group Intech Future Scholarship, **(10 selected annually)**, 2026
@@ -47,7 +47,7 @@ Email: songwenxuan0115 [AT] gmail.com
 - **Champion**, ICRA-26 WBCD Competition (Logistic Picking Track), 2026
 - [**Innovibe Rising Star Award**, Beijing Academy of Artificial Intelligence (BAAI)](https://mp.weixin.qq.com/s/VwzvuyToY79B2DtWmenjVQ), **(20 selected annually)**, 2026
 - [**Next-20 Award**, Embodied AI 100 in China](https://www.modelscope.cn/learn/6060), **(20 selected annually)**, 2026
-- **Golden Reviewer**, International Conference of Machine Learning (ICML-26), 2026
+- **Golden Reviewer**, International Conference of Machine Learning (ICML-26), 2026 -->
 
 # Recent
 
